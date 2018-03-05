@@ -1,1 +1,0 @@
-can you please add an issue tracker to the project, I would like to report a bug (which is quite a show stopper as I see it - restarting the container doesn't use an already authenticated account but tries to re-authenticate which fails, as the authentication code is already been used - so syncing completely stops)
