@@ -1,1 +1,1 @@
-Welcome to the docker-insync wiki!
+Welcome to the **docker-insync** wiki!
